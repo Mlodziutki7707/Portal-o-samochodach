@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Portal o samochodach</title>
+</head>
+
+
+<body>
+
+<div id="header">
+  <h1>Portal o samochodach</h1>
+  <p id="ciekawostka"></p>
+</div>
+
+<div id="main">
+
+  <div class="box">
+    <h2>Szukaj samochodu</h2>
+    <input type="text" id="szukaj" onkeyup="filtruj()">
+  </div>
+
+  <div class="box">
+    <h2>Logowanie</h2>
+    Login:
+    <input type="text" id="login">
+    <button onclick="zaloguj()">Zaloguj się</button>
+    <p id="blad" class="blad"></p>
+    <p id="witaj"></p>
+  </div>
+
+  <div class="box">
+    <h2>Lista samochodów</h2>
+    <div id="lista"></div>
+  </div>
+
+</div>
+   <script src="script.js"></script>
+</body>
+</html>
